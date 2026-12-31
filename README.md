@@ -1,25 +1,22 @@
-# ☕ Estudos de Java
+# Estudos de Java
 
-Repositório de exercícios práticos desenvolvidos por Caio Lucius durante os estudos de Java. Cada aula tem sua própria pasta, permitindo acompanhar a evolução do aprendizado.
+## Objetivo
 
-## Exercícios
+Registrar a evolução no estudo de Java por meio de exercícios práticos do curso de Nélio Alves, organizados em pastas por aula.
 
-| Aula | Tema | Código |
-| --- | --- | --- |
-| 31 | Saída de dados em Java | [ExercicioDeFixacao.java](aula-31-saida-de-dados/ExercicioDeFixacao.java) |
+## Funcionalidades e escopo
 
-## Aula 31 — Saída de dados
+- Aula 31: declaração de variáveis, saída de dados e uso de `println` e `printf`.
+- Formatação de texto, números inteiros e caracteres; precisão decimal com arredondamento na saída.
+- Formatação regional com `Locale.US`.
 
-Exercício de fixação realizado no curso de Java de Nélio Alves e executado no VS Code.
+## Tecnologias
 
-- Declaração de variáveis com os tipos `String`, `int`, `char` e `double`.
-- Saída de dados com `System.out.println` e `System.out.printf`.
-- Formatação de textos, números e casas decimais.
-- Arredondamento na saída e uso de `Locale.US` para o ponto decimal.
+Java e JDK; Visual Studio Code.
 
 ## Como executar
 
-Com o JDK instalado, abra a pasta do exercício no VS Code e execute o método `main`. Também é possível usar o terminal:
+Com o JDK instalado, abra [a aula 31](aula-31-saida-de-dados/ExercicioDeFixacao.java) no VS Code e execute o método `main`. Alternativamente, use:
 
 ```bash
 cd aula-31-saida-de-dados
@@ -27,4 +24,16 @@ javac ExercicioDeFixacao.java
 java ExercicioDeFixacao
 ```
 
-**Autor:** Caio Lucius.
+As linhas formatadas com o locale padrão podem usar vírgula ou ponto, dependendo da configuração do ambiente. A última linha usa `Locale.US` explicitamente.
+
+## Capturas de tela
+
+A execução da aula 31 foi conferida no VS Code. Captura limpa da saída a incluir posteriormente, sem informações pessoais. Resultado verificado: `53,23456700`, `53,235` e `53.235` na configuração usada no exercício.
+
+## Status
+
+Em evolução; exercício da aula 31 concluído e executado.
+
+## Autoria
+
+Responsável pelo repositório: [Caio Lucius](https://github.com/caioluciusofc). Projeto de estudo acadêmico.
